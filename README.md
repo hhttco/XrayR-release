@@ -12,7 +12,7 @@ Find the source code here: [XrayR-project/XrayR-25.3.6](https://github.com/hhttc
 # 一键安装
 
 ```
-bash <(curl -Ls https://raw.githubusercontent.com/XrayR-project/XrayR-release/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/hhttco/XrayR-release/main/install.sh)
 ```
 # Docker 安装
 
