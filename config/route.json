@@ -1,6 +1,38 @@
 {
-    "domainStrategy": "IPOnDemand",
+    "domainStrategy": "AsIs",
     "rules": [
+        {
+          "type": "field",
+          "outboundTag": "block",
+          "domain": [
+            "domain:packetstream.io",
+            "domain:honeygain.com",
+            "domain:iproyal.com",
+            "domain:peer2profit.com",
+            "domain:earnapp.com",
+            "domain:traffmonetizer.com",
+            "domain:repocket.com",
+            "domain:mystnodes.com",
+            "domain:grass.io",
+            "domain:getgrass.io",
+            "domain:doubleverify.com",
+            "domain:dv.tech",
+            "domain:adsafeprotected.com",
+            "domain:moatads.com",
+            "domain:2mdn.net",
+            "domain:ifconfig.me",
+            "domain:ipinfo.io",
+            "domain:ip-api.com",
+            "domain:api.ipify.org",
+            "domain:whatismyipaddress.com",
+            "domain:speedtest.net",
+            "domain:fast.com",
+            "domain:xunlei.com",
+            "domain:sandai.net",
+            "keyword:torrent",
+            "keyword:announce"
+          ]
+        },
         {
             "type": "field",
             "outboundTag": "block",
@@ -13,18 +45,6 @@
             "outboundTag": "block",
             "protocol": [
                 "bittorrent"
-            ]
-        },
-        {
-            "type": "field",
-            "outboundTag": "socks5-warp",
-            "domain": []
-        },
-        {
-            "type": "field",
-            "outboundTag": "IPv6_out",
-            "domain": [
-                "geosite:netflix"
             ]
         },
         {
